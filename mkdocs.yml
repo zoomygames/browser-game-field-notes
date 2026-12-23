@@ -1,0 +1,9 @@
+site_name: Browser Game Field Notes
+site_description: Bugs we found and fixed in our own browser games, with the code that fixed them.
+theme:
+  name: readthedocs
+nav:
+  - Start here: index.md
+  - Mouse look without pointer lock: pointer-lock.md
+  - Loading that can't get stuck: loading.md
+  - Small bugs that felt big: small-bugs.md
